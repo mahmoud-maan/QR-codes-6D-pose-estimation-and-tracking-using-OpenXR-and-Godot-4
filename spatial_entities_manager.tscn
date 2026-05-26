@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://spatial_entities_manager.gd" id="1_manager"]
+[ext_resource type="PackedScene" path="res://coordinate_display.tscn" id="2_coordinate"]
+
+[node name="SpatialEntitiesManager" type="Node3D"]
+script = ExtResource("1_manager")
+marker_tracker_scene = ExtResource("2_coordinate")
